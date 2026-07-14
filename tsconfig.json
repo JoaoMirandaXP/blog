@@ -1,21 +1,26 @@
-// Visit https://aka.ms/tsconfig to read more about this file
-  {
-  "include": ["./src/**/*"],
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
   "compilerOptions": {
-  
+    // File Layout
     "rootDir": "./src",
-    "outDir": "./.dist/js",
+    "outDir": "./.dist",
+    "include": "./src/**/*.{ts, tsx}",
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "preserve",
+    "module": "nodenext",
     "target": "esnext",
-    "types": ["vite/client"],
-    "moduleResolution": "bundler",
+    "types": [],
+    
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
-
+    
     // Recommended Options
     "strict": true,
     "jsx": "react-jsx",
@@ -24,9 +29,5 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-    // Other Outputs
-    "declaration": false, // arquivos de dependência d.ts
-    "sourceMap" : false, // js.map
-    "declarationMap":false
   }
 }
